@@ -1,0 +1,5 @@
+{
+  "name": "ConsigFacil Email Update",
+  "description": "A ConsigFacil application for institutional email updates, featuring a progress tracker and document checklist.",
+  "requestFramePermissions": []
+}
